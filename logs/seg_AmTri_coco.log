@@ -1,0 +1,17 @@
+2026-07-17 22:36:30,228 - infer_seg_coco.py - INFO: infer_seg_coco.py version: coco-full-val-streaming-memory-safe-v4
+2026-07-17 22:36:30,228 - infer_seg_coco.py - INFO: Output directory: ./w_outputs/ms_coco/2026-07/coco_train_coco_16-17-27-10/val/val_model_iter_100000_segs
+2026-07-17 22:36:30,228 - infer_seg_coco.py - INFO: Validated split 'val': 40137 images (full COCO val)
+2026-07-17 22:36:31,913 - vision_transformer.py - INFO: using MLP layer as FFN
+2026-07-17 22:36:33,311 - infer_seg_coco.py - INFO: Checkpoint loaded: ./w_outputs/ms_coco/2026-07/coco_train_coco_16-17-27-10/checkpoints/model_iter_100000.pth | missing=1 | unexpected=0
+2026-07-17 22:36:33,314 - infer_seg_coco.py - INFO: Set model.current_iter=100000 for inference.
+2026-07-17 22:36:33,323 - infer_seg_coco.py - INFO: Inference scales: [1.0, 0.7, 1.2, 1.5]
+2026-07-17 22:36:33,323 - infer_seg_coco.py - INFO: Sequential flip inference: True
+2026-07-17 22:36:33,323 - infer_seg_coco.py - INFO: AMP: True
+2026-07-17 22:36:33,323 - infer_seg_coco.py - INFO: Fusion/logit spatial scale: 0.200
+2026-07-17 22:36:33,323 - infer_seg_coco.py - INFO: Raw indexed predictions: save=False, resume=True, directory=./w_outputs/ms_coco/2026-07/coco_train_coco_16-17-27-10/val/val_model_iter_100000_segs/raw_seg_preds
+2026-07-17 22:36:33,323 - infer_seg_coco.py - WARNING: DenseCRF is enabled for 40137 validation images. This requires saved logits and can be very slow; raw inference itself remains streaming.
+2026-07-17 23:39:06,550 - infer_seg_coco.py - INFO: raw results | images=40137 | pixel acc=85.25% | mAcc=65.56% | mIoU(81)=51.49% | mIoU(fg80)=51.08%
+2026-07-17 23:39:06,567 - infer_seg_coco.py - INFO: Saved metrics: ./w_outputs/ms_coco/2026-07/coco_train_coco_16-17-27-10/val/val_model_iter_100000_segs/raw_metrics.json
+2026-07-17 23:39:06,601 - infer_seg_coco.py - INFO: Starting DenseCRF: images=40137, iter=10, jobs=8, skip_existing=True
+2026-07-19 06:10:16,065 - infer_seg_coco.py - INFO: crf results | images=40137 | pixel acc=85.53% | mAcc=64.29% | mIoU(81)=51.96% | mIoU(fg80)=51.56%
+2026-07-19 06:10:16,081 - infer_seg_coco.py - INFO: Saved metrics: ./w_outputs/ms_coco/2026-07/coco_train_coco_16-17-27-10/val/val_model_iter_100000_segs/crf_metrics.json
